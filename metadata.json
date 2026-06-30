@@ -1,0 +1,6 @@
+{
+  "name": "Suno Prompt Studio",
+  "description": "L'Orchestrateur Musical IA pour Suno AI - Transformez vos prompts simples en chefs-d'œuvre de production.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
